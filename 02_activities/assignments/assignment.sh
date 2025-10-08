@@ -18,6 +18,7 @@ cd newproject
 
 mkdir analysis output
 touch README.md
+echo "# Project Name: DSI Consulting Inc." > README.md
 touch analysis/main.py
 
 # download client data
@@ -63,6 +64,7 @@ find ./data/raw -maxdepth 1 -type f -name '*event*.log'  -exec cp {} ./data/proc
 
 
 # 7. For user privacy, remove all files containing IP addresses (files with "ipaddr" in the filename) from ./data/raw and ./data/processed/user_logs
+rf -rf ./data
 
 rm -f ./data/raw/*ipaddr* 2>/dev/null || true
 rm -f ./data/processed/user_logs/*ipaddr* 2>/dev/null || true
