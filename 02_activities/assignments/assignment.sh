@@ -76,4 +76,3 @@ find ./data/processed -type f | sort > ./data/inventory.txt
 ###########################################
 
 echo "Project setup is complete!
-
